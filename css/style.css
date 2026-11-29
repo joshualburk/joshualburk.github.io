@@ -479,11 +479,11 @@ main {
    ========================================================= */
 
 /* ----- A. Page introduction: uses the .hero layout from the Home page ----- */
-/* IMAGE: add images/world-hero.jpg for the World hero artwork */
+/* IMAGE: images/hero-world.jpg is the World page banner artwork */
 #world-hero {
   min-height: 420px;
   background-image: linear-gradient(rgba(17, 21, 26, 0.2), rgba(17, 21, 26, 0.9)),
-                    url(../images/world-hero.jpg),
+                    url(../images/hero-world.jpg),
                     linear-gradient(135deg, #2A2550, #11151A 60%, #2E3558);
 }
 
