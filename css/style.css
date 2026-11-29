@@ -173,9 +173,10 @@ main {
 }
 
 /* ===== THE LOST HOUR (story section under Welcome) =====
-   A dark, mostly-text panel. The top gradient is very dark so the long
-   text stays easy to read. Add images/lost-hour.jpg later if you want
-   artwork behind it; until then the purple glow gradient shows. */
+   A mostly-text panel. The top gradient darkens the background just
+   enough to keep the long text easy to read. Add images/lost-hour.jpg
+   later if you want artwork behind it; until then the purple glow
+   gradient shows. */
 /* Shared dark panel: also used by the World page's Lost Hour story
    and the Feedback section on game.html */
 #lost-hour,
@@ -189,11 +190,19 @@ main {
 }
 
 #lost-hour {
-  background-image: linear-gradient(rgba(17, 21, 26, 0.8), rgba(17, 21, 26, 0.95)),
+  background-image: linear-gradient(rgba(17, 21, 26, 0.35), rgba(17, 21, 26, 0.7)),
                     url(../images/lost-hour.jpg),
-                    radial-gradient(circle at top, #3A3470, #11151A 70%);
+                    radial-gradient(circle at top, #8A80D0, #4A4390 45%, #1B2030 90%);
   background-size: cover;
   background-position: center;
+}
+
+/* See-through dark box behind the Home story text, so the brighter
+   artwork shows around it while the words stay easy to read */
+#lost-hour .story-text {
+  padding: 1.5em;
+  background-color: rgba(17, 21, 26, 0.6);
+  border-radius: 6px;
 }
 
 /* Keeps the lines a comfortable reading length on wide screens */
