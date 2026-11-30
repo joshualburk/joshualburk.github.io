@@ -527,11 +527,12 @@ main {
 /* ----- C. The Lost Hour: prominent artwork behind a dark overlay.
    The panel box comes from the shared #lost-hour rule above, and the
    text styles (.story-question, .story-ending) are reused from Home. ----- */
-/* IMAGE: add images/world-lost-hour.jpg (darkness, a blinding flash, or a frozen world) */
+/* IMAGE: uses the same images/lost-hour.jpg artwork as the Home page,
+   with the same lighter overlay */
 #world-lost-hour {
   padding: 3em 1em;
-  background-image: linear-gradient(rgba(17, 21, 26, 0.55), rgba(17, 21, 26, 0.85)),
-                    url(../images/world-lost-hour.jpg),
+  background-image: linear-gradient(rgba(17, 21, 26, 0.35), rgba(17, 21, 26, 0.7)),
+                    url(../images/lost-hour.jpg),
                     radial-gradient(ellipse at top, #E7E9E6, #625A9B 15%, #11151A 60%);
   background-size: cover;
   background-position: center;
@@ -541,7 +542,7 @@ main {
 /* A second dark layer right behind the words keeps the long story readable */
 #world-lost-hour .story-text {
   padding: 1.5em;
-  background-color: rgba(17, 21, 26, 0.8);
+  background-color: rgba(17, 21, 26, 0.6);
   border: 1px solid rgba(201, 174, 99, 0.4);
   border-radius: 6px;
 }
