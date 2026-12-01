@@ -71,14 +71,13 @@
         <p>Essetara: Manifest is currently in alpha development. Your feedback will help identify unclear rules, improve gameplay mechanics, and guide future changes. After trying the game, please complete the feedback form and share your experience.</p>
 
         <!-- ----- Feedback form (same setup as the class reservations form).
-             NOTE: the action sends answers to the textbook's practice script,
-             which only displays them on a confirmation page. They are not
-             emailed or saved anywhere. Replace the action later with a real
-             form service if you want to receive feedback. ----- -->
+             NOTE: action="#" follows the project instructions: there is no
+             server-side processing, so pressing Submit does not send or save
+             the answers anywhere. ----- -->
         <article class="feedback-box">
           <h3>Essetara: Manifest &ndash; Alpha Playtest Feedback</h3>
 
-          <form method="post" action="https://webdevbasics.net/scripts/pacific.php">
+          <form method="post" action="#">
             <label for="tester-name">1. Name or Username (Optional)</label>
             <input type="text" id="tester-name" name="tester-name">
 
@@ -124,8 +123,11 @@
         <li><a href="game.html">Game</a></li>
       </ul>
 
-      <!-- Replace YOUR-EMAIL@example.com with your real contact email (in both places below) -->
-      <p>Contact: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+      <!-- Email link: mailto: opens the visitor's email program -->
+      <p>Contact: <a href="mailto:JoshuaLBurk@gmail.com">JoshuaLBurk@gmail.com</a></p>
+
+      <!-- External link to another website -->
+      <p>Built with <a href="https://www.summerengine.com">Summer Engine</a></p>
 
       <p>&copy; 2026 Essetara: Manifest. All rights reserved.</p>
     </footer>
