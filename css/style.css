@@ -594,6 +594,28 @@ main {
                     linear-gradient(135deg, #2A2550, #11151A 50%, #2E3558);
 }
 
+/* How to Play video section */
+.video-box {
+  margin-bottom: 1.5em;
+  padding: 1.5em 1em;
+  background-color: #1B2030;
+  border: 1px solid #4E5A8A;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* The video shrinks to fit small screens and never grows past 800px */
+.video-box video {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid #C9AE63;
+  border-radius: 4px;
+  background-color: #000000;
+}
+
 /* Gold-trimmed box around the game */
 .game-frame-box {
   margin-bottom: 1.5em;

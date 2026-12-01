@@ -34,6 +34,19 @@
         <p>An early prototype of Essetara: Manifest. Expect placeholder art and debug controls.</p>
       </section>
 
+      <!-- ===== HOW TO PLAY VIDEO (uses the HTML5 <video> tag)
+           controls = shows play, pause, and volume buttons
+           preload="metadata" = loads only the length and first frame
+           until the visitor presses play ===== -->
+      <section id="how-to-play" class="video-box">
+        <h2>How to Play</h2>
+        <p>New to Essetara: Manifest? Watch this short walkthrough of the alpha demo before you play.</p>
+        <video controls preload="metadata" width="1128" height="640">
+          <source src="video/how-to-play.mp4" type="video/mp4">
+          <p>Your browser does not support the video tag. <a href="video/how-to-play.mp4">Download the How to Play video</a> instead.</p>
+        </video>
+      </section>
+
       <!-- ===== GAME: the exported game lives in the demo/ folder.
            To update it, replace the files in demo/ with a new web export. ===== -->
       <section class="game-frame-box">
