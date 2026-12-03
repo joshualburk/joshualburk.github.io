@@ -372,22 +372,24 @@ main {
   text-align: center;
 }
 
-/* IMAGES: faction header backgrounds. The gradient keeps the left side
-   dark for the text and lets the artwork show on the right. */
+/* IMAGES: faction header backgrounds (1920 x 600, emblem on the right).
+   Phones and tablets: the text sits on top of the emblem, so an even
+   dark overlay covers the whole image to keep the text readable.
+   Wide screens (1200px media query) use a left-to-right fade instead. */
 #order-of-absolution .faction-header {
-  background-image: linear-gradient(to right, rgba(17, 21, 26, 0.95) 40%, rgba(17, 21, 26, 0.4)),
+  background-image: linear-gradient(rgba(17, 21, 26, 0.85), rgba(17, 21, 26, 0.85)),
                     url(../images/faction-absolution.jpg),
                     linear-gradient(to right, #1B2030, #3A2E4A);
 }
 
 #esses-chosen .faction-header {
-  background-image: linear-gradient(to right, rgba(17, 21, 26, 0.95) 40%, rgba(17, 21, 26, 0.4)),
+  background-image: linear-gradient(rgba(17, 21, 26, 0.85), rgba(17, 21, 26, 0.85)),
                     url(../images/faction-chosen.jpg),
                     linear-gradient(to right, #1B2030, #24384A);
 }
 
 #horizon-industries .faction-header {
-  background-image: linear-gradient(to right, rgba(17, 21, 26, 0.95) 40%, rgba(17, 21, 26, 0.4)),
+  background-image: linear-gradient(rgba(17, 21, 26, 0.85), rgba(17, 21, 26, 0.85)),
                     url(../images/faction-horizon.jpg),
                     linear-gradient(to right, #1B2030, #2E3558);
 }
@@ -1321,6 +1323,7 @@ footer a:focus {
     font-size: 3.2em;
   }
 
+
   main {
     padding: 2em;
   }
@@ -1379,5 +1382,33 @@ footer a:focus {
     flex: 1;
     min-width: 0;
     padding: 2em;
+  }
+}
+
+/* ===== WIDE SCREENS (1200px and up) ===== */
+@media (min-width: 1200px) {
+  /* Factions page: keep the text on the dark left side and leave the
+     right side of the box clear so the faction emblem art shows.
+     (Narrower screens use the even dark overlay set earlier.) */
+  .faction-header {
+    padding-right: 36%;
+  }
+
+  #order-of-absolution .faction-header {
+    background-image: linear-gradient(to right, rgba(17, 21, 26, 0.95) 45%, rgba(17, 21, 26, 0.3) 75%),
+                      url(../images/faction-absolution.jpg),
+                      linear-gradient(to right, #1B2030, #3A2E4A);
+  }
+
+  #esses-chosen .faction-header {
+    background-image: linear-gradient(to right, rgba(17, 21, 26, 0.95) 45%, rgba(17, 21, 26, 0.3) 75%),
+                      url(../images/faction-chosen.jpg),
+                      linear-gradient(to right, #1B2030, #24384A);
+  }
+
+  #horizon-industries .faction-header {
+    background-image: linear-gradient(to right, rgba(17, 21, 26, 0.95) 45%, rgba(17, 21, 26, 0.3) 75%),
+                      url(../images/faction-horizon.jpg),
+                      linear-gradient(to right, #1B2030, #2E3558);
   }
 }
