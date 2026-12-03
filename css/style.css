@@ -707,7 +707,7 @@ main {
   outline: none;
 }
 
-/* Question 2: Yes/No buttons with the email field beside them */
+/* Question 2: Yes/No buttons on one row, the email field on its own row below */
 #feedback .contact-choice label {
   margin: 0 1.5em 0 0.4em;
 }
@@ -1318,26 +1318,6 @@ footer a:focus {
   .site-card {
     flex: 1;
     margin-bottom: 0;
-  }
-
-  /* Game page feedback: Yes/No and the email field sit side by side */
-  .contact-row {
-    display: flex;
-    flex-direction: row;
-    align-items: flex-end;
-    gap: 1.5em;
-  }
-
-  .contact-choice {
-    padding-bottom: 0.6em;
-  }
-
-  .contact-email {
-    flex: 1;
-  }
-
-  #feedback .contact-email label {
-    margin-top: 0;
   }
 }
 
