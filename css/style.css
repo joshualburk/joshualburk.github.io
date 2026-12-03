@@ -1069,6 +1069,42 @@ main {
   background-color: rgba(78, 90, 138, 0.15);
 }
 
+/* Three-column Essence and Catalyst tables.
+   table-layout: fixed makes the browser use the widths below,
+   and long text wraps inside each cell. Phone sizes come first;
+   the 600px media query gives wider screens more room. */
+.example-table {
+  max-width: 100%;
+  table-layout: fixed;
+  font-size: 0.85em;
+}
+
+.example-table th,
+.example-table td {
+  padding: 0.4em 0.5em;
+  overflow-wrap: break-word;
+}
+
+/* Column widths: name, Represents, Example Applications */
+.example-table thead th:nth-child(1) {
+  width: 32%;
+}
+
+.example-table thead th:nth-child(2) {
+  width: 30%;
+}
+
+.example-table thead th:nth-child(3) {
+  width: 38%;
+}
+
+/* Note under the Essence and Catalyst tables */
+.table-note {
+  font-size: 0.9em;
+  font-style: italic;
+  color: #C5C9D0;
+}
+
 /* Glossary */
 .glossary dt {
   font-weight: bold;
@@ -1147,6 +1183,28 @@ footer a:focus {
 @media (min-width: 600px) {
   header h1 {
     font-size: 2.6em;
+  }
+
+  /* Three-column rules tables: normal text size and padding */
+  .example-table {
+    font-size: 0.95em;
+  }
+
+  .example-table th,
+  .example-table td {
+    padding: 0.5em 0.75em;
+  }
+
+  .example-table thead th:nth-child(1) {
+    width: 22%;
+  }
+
+  .example-table thead th:nth-child(2) {
+    width: 34%;
+  }
+
+  .example-table thead th:nth-child(3) {
+    width: 44%;
   }
 
   /* Navigation becomes a horizontal bar */

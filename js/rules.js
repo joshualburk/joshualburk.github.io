@@ -190,10 +190,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
     chapter.querySelectorAll(".rule").forEach(function (rule) {
       var heading = rule.querySelector("h4");
+      // Work on a copy so the page itself is not changed. Adding a space
+      // after each table cell keeps cell text from running together
+      // (for example "Celestial Time, space..." instead of "CelestialTime, space...")
+      var copy = rule.cloneNode(true);
+      copy.querySelectorAll("th, td").forEach(function (cell) {
+        cell.appendChild(document.createTextNode(" "));
+      });
       searchIndex.push({
         id: rule.id || chapter.id,
         title: heading ? heading.textContent : chapterTitle,
-        text: rule.textContent.replace(/\s+/g, " ").trim()
+        text: copy.textContent.replace(/\s+/g, " ").trim()
       });
     });
   });

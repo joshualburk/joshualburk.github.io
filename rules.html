@@ -7,9 +7,10 @@
   <meta name="description" content="The Essetara: Manifest rulebook: Domains, Essence, Catalyst Cards, Tempo, combat, and more.">
   <!-- ?v=2 makes browsers download the newest stylesheet instead of an old saved copy.
        Change the number (v=3, v=4...) whenever style.css changes. -->
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
   <!-- Builds the chapter menu, search, and Back to Top control -->
-  <script src="js/rules.js" defer></script>
+  <!-- ?v=2 makes browsers download the newest script (change it when rules.js changes) -->
+  <script src="js/rules.js?v=2" defer></script>
 </head>
 <body>
   <div id="wrapper">
@@ -286,23 +287,27 @@
 
             <section class="rule" id="s5-1">
               <h4>5.1 Six Essence Types</h4>
-              <table class="rules-table">
+              <!-- Three-column table: the example-table class sets the column widths (see style.css) -->
+              <table class="rules-table example-table">
                 <caption>The six Essence types</caption>
                 <thead>
                   <tr>
                     <th scope="col">Essence</th>
                     <th scope="col">Represents</th>
+                    <th scope="col">Example Applications</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row">Elemental</th><td>Natural elements and physical forces</td></tr>
-                  <tr><th scope="row">Cyclical</th><td>Life, death, growth and decay</td></tr>
-                  <tr><th scope="row">Celestial</th><td>Time, space, gravity and cosmic phenomena</td></tr>
-                  <tr><th scope="row">Equilibrium</th><td>Balance, order, chaos and instability</td></tr>
-                  <tr><th scope="row">Psychic</th><td>Thought, emotion, memory and perception</td></tr>
-                  <tr><th scope="row">Aetheric</th><td>Spirits, souls, bonds and supernatural planes</td></tr>
+                  <tr><th scope="row">Elemental</th><td>Natural elements and physical forces</td><td>Creating flames, generating lightning, raising stone barriers</td></tr>
+                  <tr><th scope="row">Cyclical</th><td>Life, death, growth and decay</td><td>Healing wounds, accelerating decay, stimulating plant growth</td></tr>
+                  <tr><th scope="row">Celestial</th><td>Time, space, gravity and cosmic phenomena</td><td>Teleporting, altering gravity, slowing time</td></tr>
+                  <tr><th scope="row">Equilibrium</th><td>Balance, order, chaos and instability</td><td>Redistributing energy, disrupting stability, restoring balance</td></tr>
+                  <tr><th scope="row">Psychic</th><td>Thought, emotion, memory and perception</td><td>Creating illusions, influencing emotions, disrupting concentration</td></tr>
+                  <tr><th scope="row">Aetheric</th><td>Spirits, souls, bonds and supernatural planes</td><td>Binding souls, establishing spiritual connections, projecting spiritual energy</td></tr>
                 </tbody>
               </table>
+              <!-- Note under the table -->
+              <p class="table-note">These examples illustrate potential applications and are not exclusive to any individual Essence or Catalyst. Abilities may combine multiple Essences and Catalysts to produce different effects.</p>
             </section>
 
             <section class="rule" id="s5-2">
@@ -376,23 +381,25 @@
 
             <section class="rule" id="s6-2">
               <h4>6.2 Six Catalysts</h4>
-              <table class="rules-table">
+              <table class="rules-table example-table">
                 <caption>The six Catalysts</caption>
                 <thead>
                   <tr>
                     <th scope="col">Catalyst</th>
                     <th scope="col">Represents</th>
+                    <th scope="col">Example Applications</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row">Force</th><td>Power or impact</td></tr>
-                  <tr><th scope="row">Motion</th><td>Position or movement</td></tr>
-                  <tr><th scope="row">Time</th><td>Duration or temporal change</td></tr>
-                  <tr><th scope="row">Magnitude</th><td>Intensity</td></tr>
-                  <tr><th scope="row">Shape</th><td>Form or area</td></tr>
-                  <tr><th scope="row">Flex</th><td>Alteration or adaptation</td></tr>
+                  <tr><th scope="row">Force</th><td>Power or impact</td><td>Striking, crushing, repelling</td></tr>
+                  <tr><th scope="row">Motion</th><td>Position or movement</td><td>Pushing, pulling, relocating</td></tr>
+                  <tr><th scope="row">Time</th><td>Duration or temporal change</td><td>Extending, delaying, accelerating</td></tr>
+                  <tr><th scope="row">Magnitude</th><td>Intensity</td><td>Amplifying, diminishing, intensifying</td></tr>
+                  <tr><th scope="row">Shape</th><td>Form or area</td><td>Creating barriers, expanding areas, forming constructs</td></tr>
+                  <tr><th scope="row">Flex</th><td>Alteration or adaptation</td><td>Redirecting, transforming, substituting</td></tr>
                 </tbody>
               </table>
+              <p class="table-note">These examples illustrate potential applications and are not exclusive to any individual Essence or Catalyst. Abilities may combine multiple Essences and Catalysts to produce different effects.</p>
               <p class="dev-notice"><strong>In development:</strong> Catalyst mechanical definitions and icons (see <a href="#s12-2">12.2</a>).</p>
             </section>
 
