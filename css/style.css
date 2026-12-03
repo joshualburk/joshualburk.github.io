@@ -317,11 +317,18 @@ main {
   margin: 0;
 }
 
-/* IMAGE: replace images/banner-factions.jpg with your Factions banner artwork */
+/* IMAGE: images/banner-factions.jpg (1920 x 400), the nine characters.
+   The dark gradient on top keeps the heading readable. */
 #factions-banner {
   background-image: linear-gradient(rgba(17, 21, 26, 0.4), rgba(17, 21, 26, 0.8)),
                     url(../images/banner-factions.jpg),
                     linear-gradient(135deg, #2A2550, #11151A 50%, #2E3558);
+}
+
+/* A dark shadow behind the letters helps them stand out from the busy art */
+#factions-banner h2,
+#factions-banner p {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95), 0 0 2px #000000;
 }
 
 /* ----- Faction jump links ----- */
@@ -1228,6 +1235,16 @@ footer a:focus {
   #welcome {
     min-height: 0;
     aspect-ratio: 1920 / 800;
+  }
+
+  /* Factions banner takes the same shape as banner-factions.jpg (1920 x 400)
+     so the characters' heads are not cut off. Flexbox centers the
+     heading and text up and down inside the box. */
+  #factions-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    aspect-ratio: 1920 / 400;
   }
 
   /* Factions page: faction text is left-aligned,
