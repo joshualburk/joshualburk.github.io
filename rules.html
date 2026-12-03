@@ -13,6 +13,15 @@
   <!-- Builds the chapter menu, search, and Back to Top control -->
   <!-- ?v=2 makes browsers download the newest script (change it when rules.js changes) -->
   <script src="js/rules.js?v=2" defer></script>
+  <!-- Google Analytics: counts visitors so the Realtime report can show them.
+       G-C9Y7GQLM05 is this site's Measurement ID. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C9Y7GQLM05"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-C9Y7GQLM05');
+  </script>
 </head>
 <body>
   <div id="wrapper">
