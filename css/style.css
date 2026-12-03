@@ -144,7 +144,7 @@ main {
   text-align: center;
 }
 
-/* IMAGE: replace images/hero-welcome.jpg with your Welcome artwork */
+/* IMAGE: Welcome artwork (images/hero-welcome.jpg, 1920 x 800) */
 #welcome {
   min-height: 420px;
   background-image: linear-gradient(rgba(17, 21, 26, 0.2), rgba(17, 21, 26, 0.9)),
@@ -152,7 +152,8 @@ main {
                     linear-gradient(135deg, #2A2550, #11151A);
 }
 
-/* IMAGE: replace images/hero-playtest.jpg with your Playtest artwork */
+/* IMAGE: Playtest artwork (images/hero-playtest.jpg, 1920 x 800).
+   The Game page banner uses this same picture. */
 #playtest {
   background-image: linear-gradient(rgba(17, 21, 26, 0.2), rgba(17, 21, 26, 0.9)),
                     url(../images/hero-playtest.jpg),
@@ -258,7 +259,7 @@ main {
   background-position: 15% center;
 }
 
-/* IMAGE: replace images/card-rules.jpg with your Rules artwork */
+/* IMAGE: Rules artwork (images/card-rules.jpg, 1920 x 800) */
 #learn-card {
   background-image: linear-gradient(rgba(17, 21, 26, 0.3), rgba(17, 21, 26, 0.9)),
                     url(../images/card-rules.jpg),
