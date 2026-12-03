@@ -77,11 +77,14 @@
         <!-- ----- Feedback form (same setup as the class reservations form).
              NOTE: action="#" follows the project instructions: there is no
              server-side processing, so pressing Submit does not send or save
-             the answers anywhere. ----- -->
+             the answers anywhere.
+             method="get" because GitHub Pages only serves pages: a "post"
+             form gets a "405 Not Allowed" error there. With "get", Submit
+             simply reloads this page. ----- -->
         <article class="feedback-box">
           <h3>Essetara: Manifest &ndash; Alpha Playtest Feedback</h3>
 
-          <form method="post" action="#">
+          <form method="get" action="#">
             <label for="tester-name">1. Name or Username (Optional)</label>
             <input type="text" id="tester-name" name="tester-name">
 
