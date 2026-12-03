@@ -356,7 +356,7 @@ main {
   border-radius: 6px;
 }
 
-/* Faction header: emblem, name, motto, and overview */
+/* Faction header: name, motto, and overview over the faction picture */
 .faction-header {
   display: flex;
   flex-direction: column;
@@ -364,37 +364,34 @@ main {
   gap: 1em;
   padding: 1.5em;
   background-color: #1B2030;
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
   border-bottom: 1px solid #4E5A8A;
   border-radius: 6px 6px 0 0;
   text-align: center;
 }
 
-/* Faction header backgrounds: a dark color fade, tinted
-   differently for each faction (no picture) */
+/* IMAGES: faction header backgrounds (1920 x 600, emblem on the right).
+   Phones and tablets: the text sits on top of the emblem, so an even
+   dark overlay covers the whole image to keep the text readable.
+   Wide screens (1200px media query) use a left-to-right fade instead. */
 #order-of-absolution .faction-header {
-  background-image: linear-gradient(to right, #1B2030, #3A2E4A);
+  background-image: linear-gradient(rgba(17, 21, 26, 0.85), rgba(17, 21, 26, 0.85)),
+                    url(../images/faction-absolution.jpg),
+                    linear-gradient(to right, #1B2030, #3A2E4A);
 }
 
 #esses-chosen .faction-header {
-  background-image: linear-gradient(to right, #1B2030, #24384A);
+  background-image: linear-gradient(rgba(17, 21, 26, 0.85), rgba(17, 21, 26, 0.85)),
+                    url(../images/faction-chosen.jpg),
+                    linear-gradient(to right, #1B2030, #24384A);
 }
 
 #horizon-industries .faction-header {
-  background-image: linear-gradient(to right, #1B2030, #2E3558);
-}
-
-/* Emblems sit on a light tile so their dark details (the Order's ring,
-   New Horizon's navy stripes) stay visible against the dark page.
-   object-fit: contain shows the whole emblem without cropping. */
-.emblem {
-  width: 110px;
-  height: 110px;
-  flex-shrink: 0;
-  padding: 4px;
-  object-fit: contain;
-  background-image: radial-gradient(#E7E9E6, #A9ADBE);
-  border: 1px solid #C9AE63;
-  border-radius: 4px;
+  background-image: linear-gradient(rgba(17, 21, 26, 0.85), rgba(17, 21, 26, 0.85)),
+                    url(../images/faction-horizon.jpg),
+                    linear-gradient(to right, #1B2030, #2E3558);
 }
 
 .faction-intro h3 {
@@ -407,6 +404,10 @@ main {
   margin: 0 0 0.5em 0;
   font-family: Georgia, "Times New Roman", serif;
   font-style: italic;
+}
+
+.faction-intro p {
+  max-width: 45em;
 }
 
 /* ----- Character cards ----- */
@@ -1229,8 +1230,8 @@ footer a:focus {
     aspect-ratio: 1920 / 800;
   }
 
-  /* Factions page: emblem sits beside the faction text,
-     separated by a thin gold line */
+  /* Factions page: faction text is left-aligned,
+     with a thin gold line along its left edge */
   .faction-header {
     flex-direction: row;
     text-align: left;
@@ -1367,5 +1368,33 @@ footer a:focus {
     flex: 1;
     min-width: 0;
     padding: 2em;
+  }
+}
+
+/* ===== WIDE SCREENS (1200px and up) ===== */
+@media (min-width: 1200px) {
+  /* Factions page: keep the text on the dark left side and leave the
+     right side of the box clear so the faction emblem art shows.
+     (Narrower screens use the even dark overlay set earlier.) */
+  .faction-header {
+    padding-right: 36%;
+  }
+
+  #order-of-absolution .faction-header {
+    background-image: linear-gradient(to right, rgba(17, 21, 26, 0.95) 45%, rgba(17, 21, 26, 0.3) 75%),
+                      url(../images/faction-absolution.jpg),
+                      linear-gradient(to right, #1B2030, #3A2E4A);
+  }
+
+  #esses-chosen .faction-header {
+    background-image: linear-gradient(to right, rgba(17, 21, 26, 0.95) 45%, rgba(17, 21, 26, 0.3) 75%),
+                      url(../images/faction-chosen.jpg),
+                      linear-gradient(to right, #1B2030, #24384A);
+  }
+
+  #horizon-industries .faction-header {
+    background-image: linear-gradient(to right, rgba(17, 21, 26, 0.95) 45%, rgba(17, 21, 26, 0.3) 75%),
+                      url(../images/faction-horizon.jpg),
+                      linear-gradient(to right, #1B2030, #2E3558);
   }
 }
