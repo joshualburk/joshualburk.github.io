@@ -737,8 +737,18 @@ main {
    ========================================================= */
 
 /* ----- Page header (no artwork: a gradient only) ----- */
+/* IMAGE: images/banner-rules.jpg (1920 x 400), cards and Essence tokens.
+   The art is busy, so a fairly dark overlay and a text shadow
+   keep the heading and paragraphs readable. */
 #rules-banner {
-  background-image: linear-gradient(135deg, #2A2550, #11151A 50%, #2E3558);
+  background-image: linear-gradient(rgba(17, 21, 26, 0.6), rgba(17, 21, 26, 0.85)),
+                    url(../images/banner-rules.jpg),
+                    linear-gradient(135deg, #2A2550, #11151A 50%, #2E3558);
+}
+
+#rules-banner h2,
+#rules-banner p {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95), 0 0 2px #000000;
 }
 
 #rules-banner p {
@@ -1241,6 +1251,16 @@ footer a:focus {
      so the characters' heads are not cut off. Flexbox centers the
      heading and text up and down inside the box. */
   #factions-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    aspect-ratio: 1920 / 400;
+  }
+
+  /* Rules banner: same idea, matching banner-rules.jpg (1920 x 400).
+     If the text needs more room, the box grows taller and the
+     picture's edges are trimmed a little. */
+  #rules-banner {
     display: flex;
     flex-direction: column;
     justify-content: center;
